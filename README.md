@@ -1,1 +1,45 @@
 # profile-README.md
+# CODEWRKS Technologies
+
+**Independent software development studio based in the United Kingdom.**
+
+We build commercial software, business applications, web platforms
+and open-source developer tools.
+
+Our focus is on practical software that gives businesses greater
+control over their technology, their data and their running costs.
+
+## Open Source
+
+We are making selected internal development tools available to the
+wider developer community.
+
+| Project | Purpose | Status |
+|---|---|---|
+| License Guard | Dependency licensing and compliance checks | Coming soon |
+| Release Diff | Reproducible build verification | Planned |
+| SQL Verify | Database backup integrity verification | Planned |
+
+## Commercial Software
+
+- **CODEWRKS One** — Customisable business management platform.
+- **CODEWRKS Guardian** — Infrastructure and WordPress fleet management.
+- **CODEWRKS Pulse** — Website and server monitoring.
+- **CODEWRKS SEO Autopilot** — WordPress SEO intelligence and automation.
+
+## What We Do
+
+- Bespoke software development
+- Website design and development
+- Mobile application development
+- Business automation
+- Infrastructure and hosting
+- Open-source development
+
+## Connect
+
+[Visit our website](https://codewrks.co.uk)
+
+---
+
+© 2026 Luke Mawdsley trading as CODEWRKS Technologies.

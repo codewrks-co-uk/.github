@@ -15,7 +15,7 @@ wider developer community.
 
 | Project | Purpose | Status |
 |---|---|---|
-| License Guard | Dependency licensing and compliance checks | Coming soon |
+| [License Guard](https://github.com/codewrks-co-uk/codewrks-license-guard) | Dependency licensing and compliance checks | Available |
 | Release Diff | Reproducible build verification | Planned |
 | SQL Verify | Database backup integrity verification | Planned |
 

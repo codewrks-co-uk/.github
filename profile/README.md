@@ -16,7 +16,7 @@ wider developer community.
 | Project | Purpose | Status |
 |---|---|---|
 | [License Guard](https://github.com/codewrks-co-uk/codewrks-license-guard) | Dependency licensing and compliance checks | Available |
-| Release Diff | Reproducible build verification | Planned |
+| [Release Diff](https://github.com/codewrks-co-uk/codewrks-release-diff) | Reproducible build verification | Available |
 | SQL Verify | Database backup integrity verification | Planned |
 
 ## Commercial Software
